@@ -1,0 +1,19 @@
+{
+  "name": "Proyector de Fotos",
+  "short_name": "Proyector",
+  "description": "Carrusel de fotos estilo proyector, optimizado para móvil y emulador Android.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#121316",
+  "theme_color": "#121316",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

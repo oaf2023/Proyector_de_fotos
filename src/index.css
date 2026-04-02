@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Work+Sans:ital,wght@0,300;0,400;0,600;1,300&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-headline: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Work Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-label: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+
+  --color-on-primary-fixed: #281900;
+  --color-secondary-container: #51443b;
+  --color-primary: #ffd79b;
+  --color-on-tertiary-fixed: #271812;
+  --color-tertiary-fixed: #fadcd2;
+  --color-surface-container-lowest: #0d0e11;
+  --color-on-tertiary-container: #5f4b43;
+  --color-secondary-fixed-dim: #d6c3b7;
+  --color-tertiary-fixed-dim: #ddc1b7;
+  --color-surface-container-low: #1a1b1e;
+  --color-surface-dim: #121316;
+  --color-error-container: #93000a;
+  --color-on-primary-fixed-variant: #604100;
+  --color-surface-variant: #343538;
+  --color-primary-fixed-dim: #ffba38;
+  --color-on-secondary: #3a2e26;
+  --color-background: #121316;
+  --color-tertiary: #f5d8cd;
+  --color-on-surface: #e3e2e6;
+  --color-surface-container-highest: #343538;
+  --color-outline: #9e8e78;
+  --color-primary-fixed: #ffdeac;
+  --color-surface-tint: #ffba38;
+  --color-on-error-container: #ffdad6;
+  --color-on-secondary-container: #c4b2a6;
+  --color-inverse-surface: #e3e2e6;
+  --color-on-secondary-fixed: #231a12;
+  --color-on-background: #e3e2e6;
+  --color-on-primary-container: #6b4900;
+  --color-secondary: #d6c3b7;
+  --color-tertiary-container: #d8bcb2;
+  --color-primary-container: #ffb300;
+  --color-on-surface-variant: #d6c4ac;
+  --color-secondary-fixed: #f3dfd2;
+  --color-error: #ffb4ab;
+  --color-surface: #121316;
+  --color-on-tertiary-fixed-variant: #56423b;
+  --color-surface-bright: #38393c;
+  --color-surface-container-high: #292a2d;
+  --color-inverse-primary: #7e5700;
+  --color-on-primary: #432c00;
+  --color-surface-container: #1f1f23;
+  --color-on-tertiary: #3e2c26;
+  --color-on-error: #690005;
+  --color-on-secondary-fixed-variant: #51443b;
+  --color-outline-variant: #514532;
+  --color-inverse-on-surface: #2f3033;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    background: #121316;
+  }
+
+  body {
+    min-height: 100vh;
+    @apply bg-background text-on-background font-body selection:bg-primary/30;
+  }
+
+  #root {
+    min-height: 100vh;
+  }
+}
+
+@layer utilities {
+  .perspective-lg {
+    perspective: 1200px;
+  }
+  .slide-glow {
+    box-shadow: 0 0 30px rgba(255, 215, 155, 0.15);
+  }
+  .projector-beam {
+    background: conic-gradient(from 160deg at 50% 0%, transparent 0deg, rgba(255, 215, 155, 0.08) 20deg, rgba(255, 215, 155, 0.08) 40deg, transparent 60deg);
+    filter: blur(15px);
+  }
+}
+
+/* Custom range styling */
+input[type=range] {
+  -webkit-appearance: none;
+  background: transparent;
+}
+input[type=range]::-webkit-slider-runnable-track {
+  width: 100%;
+  height: 2px;
+  background: rgba(255, 215, 155, 0.2);
+  border-radius: 1px;
+}
+input[type=range]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  height: 12px;
+  width: 12px;
+  border-radius: 2px;
+  background: #ffd79b;
+  cursor: pointer;
+  margin-top: -5px;
+  box-shadow: 0 0 10px rgba(255, 215, 155, 0.5);
+}
+
+@media (max-width: 768px) {
+  .projector-beam {
+    width: 220%;
+    opacity: 0.4;
+  }
+}

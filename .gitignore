@@ -1,0 +1,12 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+*.png
+*.apk
+.idea/
+android/.idea/
+.env*
+!.env.example
